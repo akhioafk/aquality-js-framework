@@ -1,0 +1,51 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build output
+dist/
+build/
+out/
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.*
+
+# IDE / Editors
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# WDIO / Allure reports
+allure-report/
+allure-results/
+reports/
+logs/
+
+# Screenshots & Videos
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+screenshots/
+videos/
+
+# Coverage
+coverage/
+.nyc_output/
+lcov-report/
+
+# Misc
+tmp/
+temp/
